@@ -33,9 +33,9 @@ topic_v2:
     internal-label: Implementation
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 16bb25a40209343edaeddb9948a58d921d3defe3
+source-git-commit: a002a5c6926cd8583dff84195f406c8f53d65a7f
 workflow-type: tm+mt
-source-wordcount: '4354'
+source-wordcount: '4390'
 ht-degree: 93%
 ---
 # Kernkomponenten-Versionen {#core-components-versions}
@@ -54,12 +54,13 @@ Die folgende Tabelle, deren Inhalt [auf GitHub mit vollständigen Versionsinform
 
 | Version | Beschreibung | AEM 6.4 | AEM 6.5 | AEM 6.5 LTS | AEM as a Cloud Service | Java | Veröffentlichungsdatum |
 |---|---|---|---|---|---|---|---|
-| [2.33.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.33.0) | In dieser Version wird eine Reihe von KI-Suchen behandelt, die sich auf Inhaltsfragmente beziehen. Außerdem wird  2 der Inhaltsfragmentkomponente eingeführt[Inhaltsfragmentkomponente](/help/components/ai-search.md) | – | 6.5.21.0+ | 6.5 LTS GA | Kontinuierlich | 8, 11, 17, 21 | &#x200B;5. Oktober 2026 |
+| [2.34.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.34.0) | Diese Version behandelt eine Reihe von Verbesserungen und Aktualisierungen im Hintergrund | – | 6.5.21.0+ | 6.5 LTS GA | Kontinuierlich | 8, 11, 17, 21 | &#x200B;30. November 2026 |
+| [2.33.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.33.0) | Diese Version behandelt eine Reihe von KI-Suchen, die sich auf Inhaltsfragmente beziehen, und führt Version 2 der [Inhaltsfragmentkomponentenversion ein.](/help/components/ai-search.md) | – | 6.5.21.0+ | 6.5 LTS GA | Kontinuierlich | 8, 11, 17, 21 | &#x200B;5. Oktober 2026 |
 | [2.32.8](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.8) | Diese Version aktiviert die [Inhaltsdatenkomponente](/help/components/ai-search.md) auf AMS. | – | 6.5.21.0+ | 6.5 LTS GA | Kontinuierlich | 8, 11, 17, 21 | &#x200B;8. September 2026 |
 | [2.32.6](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.6) | Diese Version behebt einen Fehler. | – | 6.5.21.0+ | 6.5 LTS GA | Kontinuierlich | 8, 11, 17, 21 | &#x200B;10. August 2026 |
 | [2.32.4](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.4) | Diese Version behebt einen Fehler. | – | 6.5.21.0+ | 6.5 LTS GA | Kontinuierlich | 8, 11, 17, 21 | &#x200B;15. Juli 2026 |
 | [2.32.2](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.2) | Diese Version behob Fehler in den vorherigen Versionen der Client-Bibliotheken für die Suche. | – | 6.5.21.0+ | 6.5 LTS GA | Kontinuierlich | 8, 11, 17, 21 | &#x200B;15. Juli 2026 |
-| [2.32.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.0) | Diese Version führt die [Inhaltsdatenkomponente](/help/components/ai-search.md) eine neue KI-Suche der [Schnellsuch-Komponente](/help/components/quick-search.md) mit einem optionalen Umschalter für KI-Suchen ein und behebt unter anderem Lokalisierungsfehler. | – | 6.5.21.0+ | 6.5 LTS GA | Kontinuierlich | 8, 11, 17, 21 | &#x200B;14. Juli 2026 |
+| [2.32.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.0) | Diese Version führt die [Inhaltsdatenkomponente](/help/components/ai-search.md) ein, eine neue KI-Suche der [Schnellsuch-Komponente](/help/components/quick-search.md) mit einem optionalen Umschalter für KI-Suchen, und behebt unter anderem Lokalisierungsfehler. | – | 6.5.21.0+ | 6.5 LTS GA | Kontinuierlich | 8, 11, 17, 21 | &#x200B;14. Juli 2026 |
 | [2.32.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.0) | Diese Version führte eine neue Version der [Schnellsuch-Komponente](/help/components/quick-search.md) mit einem optionalen Umschalter für KI-Suchen ein und behebt unter anderem Lokalisierungsfehler. | – | 6.5.21.0+ | 6.5 LTS GA | Kontinuierlich | 8, 11, 17, 21 | &#x200B;14. Juli 2026 |
 | [2.31.2](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.31.2) | Diese Version behebt Fehler, bei denen bestimmte Informationen nicht ordnungsgemäß persistiert wurden. | – | 6.5.21.0+ | 6.5 LTS GA | Kontinuierlich | 8, 11, 17, 21 | &#x200B;22. Juni 2026 |
 | [2.31.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.31.0) | Mit dieser Version wurde die Unterstützung für JSON-LD-Daten für die Seitenkomponente sowie eine verbesserte Leistung für mehrere andere Komponenten zusätzlich zu zahlreichen Fehlerbehebungen eingeführt. | – | 6.5.21.0+ | 6.5 LTS GA | Kontinuierlich | 8, 11, 17, 21 | &#x200B;19. Mai 2026 |
